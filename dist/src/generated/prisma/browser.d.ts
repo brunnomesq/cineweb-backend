@@ -1,0 +1,13 @@
+import * as Prisma from './internal/prismaNamespaceBrowser.js';
+export { Prisma };
+export * as $Enums from './enums.js';
+export * from './enums.js';
+export type Genero = Prisma.GeneroModel;
+export type Filme = Prisma.FilmeModel;
+export type Sala = Prisma.SalaModel;
+export type Sessao = Prisma.SessaoModel;
+export type Ingresso = Prisma.IngressoModel;
+export type LancheCombo = Prisma.LancheComboModel;
+export type Pedido = Prisma.PedidoModel;
+export type PedidoIngresso = Prisma.PedidoIngressoModel;
+export type PedidoLanche = Prisma.PedidoLancheModel;
